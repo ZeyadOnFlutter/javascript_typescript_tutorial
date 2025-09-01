@@ -40,13 +40,11 @@ class MyUser {
 class SubUser extends MyUser {
     email;
     name;
-    userId;
     isFamily = true;
     constructor(email, name, userId) {
         super(email, name, userId);
         this.email = email;
         this.name = name;
-        this.userId = userId;
     }
     changeCourseCount(courseNum) {
         this._courseCount = courseNum;

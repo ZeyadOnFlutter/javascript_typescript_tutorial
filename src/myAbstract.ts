@@ -23,3 +23,4 @@ class Instagram extends TakePhoto {
   }
 }
 const hc = new Instagram('test', 'test', 5);
+hc.getReelTime();
